@@ -1,0 +1,137 @@
+{
+  "accuracy_by_policy_and_budget": {
+    "center_bias": {
+      "1": {
+        "accuracy": 0.3,
+        "mean_max_posterior": 0.298674243,
+        "pixel_units": 9,
+        "trials": 40
+      },
+      "2": {
+        "accuracy": 0.925,
+        "mean_max_posterior": 0.901565479,
+        "pixel_units": 18,
+        "trials": 40
+      },
+      "3": {
+        "accuracy": 0.95,
+        "mean_max_posterior": 0.954846725,
+        "pixel_units": 27,
+        "trials": 40
+      },
+      "4": {
+        "accuracy": 0.975,
+        "mean_max_posterior": 0.977182938,
+        "pixel_units": 36,
+        "trials": 40
+      }
+    },
+    "greedy_information_gain": {
+      "1": {
+        "accuracy": 0.9,
+        "mean_max_posterior": 0.85,
+        "pixel_units": 9,
+        "trials": 40
+      },
+      "2": {
+        "accuracy": 0.75,
+        "mean_max_posterior": 0.822607585,
+        "pixel_units": 18,
+        "trials": 40
+      },
+      "3": {
+        "accuracy": 0.975,
+        "mean_max_posterior": 0.953377968,
+        "pixel_units": 27,
+        "trials": 40
+      },
+      "4": {
+        "accuracy": 1.0,
+        "mean_max_posterior": 0.99265117,
+        "pixel_units": 36,
+        "trials": 40
+      }
+    },
+    "saliency": {
+      "1": {
+        "accuracy": 0.325,
+        "mean_max_posterior": 0.314204545,
+        "pixel_units": 9,
+        "trials": 40
+      },
+      "2": {
+        "accuracy": 0.3,
+        "mean_max_posterior": 0.322963688,
+        "pixel_units": 18,
+        "trials": 40
+      },
+      "3": {
+        "accuracy": 0.3,
+        "mean_max_posterior": 0.324338619,
+        "pixel_units": 27,
+        "trials": 40
+      },
+      "4": {
+        "accuracy": 0.85,
+        "mean_max_posterior": 0.871334521,
+        "pixel_units": 36,
+        "trials": 40
+      }
+    }
+  },
+  "fixation_comparison_synthetic": {
+    "center_bias": {
+      "first_glimpse_kl_bits": 2.196679217,
+      "predicted_first_cell": 5,
+      "top3_cells": [
+        0,
+        1,
+        5
+      ],
+      "top3_overlap": 1
+    },
+    "greedy_information_gain": {
+      "first_glimpse_kl_bits": 3.449743858,
+      "predicted_first_cell": 0,
+      "top3_cells": [
+        0,
+        1,
+        2
+      ],
+      "top3_overlap": 0
+    },
+    "saliency": {
+      "first_glimpse_kl_bits": 2.847208364,
+      "predicted_first_cell": 11,
+      "top3_cells": [
+        0,
+        1,
+        11
+      ],
+      "top3_overlap": 0
+    }
+  },
+  "gate_checks": {
+    "development_scenes": 20,
+    "equal_pixel_budget_all_policies": true,
+    "greedy_best_at_max_k": true,
+    "held_out_scenes": 40,
+    "no_unobserved_cell_accessed": true,
+    "pilot_gate_satisfied": true,
+    "primary_k": 3,
+    "separate_synthetic_fixation_present": true,
+    "trial_rows": 480,
+    "visibility_mask_ok": true
+  },
+  "primary_budget": {
+    "accuracy": {
+      "center_bias": 0.95,
+      "greedy_information_gain": 0.975,
+      "saliency": 0.3
+    },
+    "glimpse_budget": 3,
+    "pixel_units": 27
+  },
+  "schema": "vision-pilot-analysis/v1",
+  "unit_of_analysis": "synthetic 4x4 masked-cell scene recognition trial (40 held-out scenes x 4 glimpse budgets x 3 policies = 480 rows)"
+}

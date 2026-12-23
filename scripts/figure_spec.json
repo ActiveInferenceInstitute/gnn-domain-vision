@@ -1,0 +1,95 @@
+{
+  "title": "Visual search and scene construction: which glance reveals the structure of a scene?",
+  "question": "Which glance reveals the structure of a scene?",
+  "slug": "vision",
+  "category": "Perception",
+  "headlines": [
+    "Gate passes: 480 trial rows over 40 held-out scenes; equal pixel budgets",
+    "Recognition accuracy versus glimpses (40 unseen scenes):",
+    "saliency: 0.325 / 0.300 / 0.300 / 0.850 (K=1..4)"
+  ],
+  "design": {
+    "data": "Pinned synthetic 4×4 cell-symbol scenes, 6 classes, 60 scenes (20 Three equal-budget glance policies, each glimpse reveals one 3×3 cell patch",
+    "mechanism": "Infer object identity, location and task context from local image patches. Fixate, zoom, revisit or report. Balance accurate recognition against viewing time and movement cost.",
+    "comparison": "Compare saliency, center bias and greedy information gain with equal pixel budgets. Score recognition versus glimpses on unseen scenes. Use human fixations separately to test predicted gaze distributions.",
+    "gate": "Proceed once compared policies see the same pixel budget and no unobserved pixel enters agent features. Defer claims about human gaze when fixation tasks or image sets differ."
+  },
+  "gate_lines": [
+    "development_scenes: 20",
+    "equal_pixel_budget_all_policies: True",
+    "greedy_best_at_max_k: True",
+    "held_out_scenes: 40",
+    "no_unobserved_cell_accessed: True",
+    "pilot_gate_satisfied: True",
+    "primary_k: 3"
+  ],
+  "footer": "Publish scan paths with per-glimpse posterior changes. Prior active vision work is substantial. The contribution is a controlled comparison of task success and human gaze under identical visibility co",
+  "alt": "Graphical abstract. Which glance reveals the structure of a scene?. Gate passes: 480 trial rows over 40 held-out scenes; equal pixel budgets Recognition accuracy versus glimpses (40 unseen scenes): saliency: 0.325 / 0.300 / 0.300 / 0.850 (K=1..4). Scope: Publish scan paths with per-glimpse posterior changes. Prior active vision work is substantial. The contribution is a controlled comparison of task success and human gaze under identical visibility co",
+  "primary": {
+    "heading": "Recognition accuracy versus glimpse budget (40 unseen scenes)",
+    "header": [
+      "Policy",
+      "K=1",
+      "K=2",
+      "K=3",
+      "K=4",
+      "Pixel units at K"
+    ],
+    "rows": [
+      [
+        "saliency",
+        "0.325",
+        "0.300",
+        "0.300",
+        "0.850",
+        "9/18/27/36"
+      ],
+      [
+        "center_bias",
+        "0.300",
+        "0.925",
+        "0.950",
+        "0.975",
+        "9/18/27/36"
+      ],
+      [
+        "greedy_information_gain",
+        "0.900",
+        "0.750",
+        "0.975",
+        "1.000",
+        "9/18/27/36"
+      ]
+    ]
+  },
+  "secondary": {
+    "heading": "Synthetic fixation comparison (separate synthetic file, NOT human data)",
+    "header": [
+      "Policy",
+      "First-glimpse KL (bits)",
+      "Top-3 overlap",
+      "Predicted first cell"
+    ],
+    "rows": [
+      [
+        "saliency",
+        "2.847",
+        "0",
+        "11"
+      ],
+      [
+        "center_bias",
+        "2.197",
+        "1",
+        "5"
+      ],
+      [
+        "greedy_information_gain",
+        "3.450",
+        "0",
+        "0"
+      ]
+    ]
+  },
+  "short": "vision"
+}
