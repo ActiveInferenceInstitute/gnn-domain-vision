@@ -1,0 +1,7 @@
+# Reproducing Visual search and scene construction: which glance reveals the structure of a scene?
+
+Run `PYTHON=python3.15 sh run.sh check` and `PYTHON=python3.14 sh run.sh check` from the repository root. [Manuscript build instructions](manuscript/README.md) describe the pinned Template checkout and rendering dependencies; `sh run.sh verify` replays the committed evidence byte-for-byte.
+
+The preprint is identified by [DOI 10.5281/zenodo.25580573](https://doi.org/10.5281/zenodo.25580573) (concept DOI [10.5281/zenodo.25580572](https://doi.org/10.5281/zenodo.25580572)). The source release [v2026.12.23](https://github.com/ActiveInferenceInstitute/gnn-domain-vision/releases/tag/v2026.12.23) matches the archived source at [Zenodo record 25580573](https://zenodo.org/records/25580573) and the GitHub release [v2026.12.23](https://github.com/ActiveInferenceInstitute/gnn-domain-vision/releases/tag/v2026.12.23).
+
+All results concern controlled simulations. State the study, parameter setting, direction of improvement, observation timing and sample with every estimate.
