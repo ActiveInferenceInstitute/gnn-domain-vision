@@ -20,12 +20,12 @@
       "trial-results.json": "8ca3568d8fa79a60aabfa0767046fee836f6cd14f8497ca07640bd6cb66f8c4c"
     },
     "manifest": "evidence/manifest.json",
-    "manifest_sha256": "29a87bd6d6405c09b55c42fbc57be8605dec3bd77b693c5a7264e451c950e94d",
+    "manifest_sha256": "c04d63faebdd5ba5e23fc977668707209a3020e4a326c51bb3c28efb49a48687",
     "replay": {
       "command": "PYTHON=python3.13 sh run.sh verify",
       "evidence_files_checked": 5,
       "log": "verification/replay.log",
-      "log_sha256": "9e47207b40e5e41928c137e3d612e453541cb3ffa04932aaa468e390c96cff53",
+      "log_sha256": "c6d2198ee1923d2949d2cdcc1d3e15b301a4ae922387197211acb5620e223d7c",
       "ok": true,
       "replayed_files": 5
     },
@@ -80,7 +80,7 @@
   },
   "verification_logs_sha256": {
     "verification/check.log": "16ce3c1a4d53ebcd041248c9d55dbea661d649cfe826f3e406f6de0cf8698a50",
-    "verification/replay.log": "9e47207b40e5e41928c137e3d612e453541cb3ffa04932aaa468e390c96cff53",
+    "verification/replay.log": "c6d2198ee1923d2949d2cdcc1d3e15b301a4ae922387197211acb5620e223d7c",
     "verification/study.log": "42b07f385cca9c0423ff63edb7922254c80c9752a873ab1ffdd4093f9a8bd2de",
     "verification/test-index.csv": "5061984d0b07d9c661caf441345fc7b0e50a49e0a89571bec12e9e210732d70f"
   },

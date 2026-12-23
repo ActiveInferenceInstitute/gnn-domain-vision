@@ -2,7 +2,7 @@
   "code_files": {
     "run.sh": "7818bab690771db55677692c24c23da97417f5a3630ece95dec9ca313fb4db5e",
     "tests/test_core.py": "e790b0ceccac883cbf1488e1c18173dd0ddf77ebae71ba4c8f37689719fc98f7",
-    "tests/test_publication.py": "a0b3da7a5c3e1c05b00799277b77a16dceaa7e27bb70d517fc7151361a826b17",
+    "tests/test_publication.py": "960326fd891588f249f489acbff408ec585b7184250c788f7b90043621d8b722",
     "tests/test_study.py": "53702b4cb4f81cb1e0fa313b5399d710411fe3707c3ca8c7a2d6b2f7120178ac",
     "vision_study/__init__.py": "0dc1a4127f652c451167a43bf6b76b50b1ce1dc74955c9058b31acf5cef0841b",
     "vision_study/core.py": "ebfb46966134b3219f978e02045e9826f7c1a64d8d6528cec3daa71f0d859e41",

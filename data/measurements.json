@@ -18374,7 +18374,7 @@
     "scene-data.json": "16b6482da293b6ad81bfaa562a3f15e2282ab324df6c89b8a5a1d8ba931b2832",
     "trial-results.json": "8ca3568d8fa79a60aabfa0767046fee836f6cd14f8497ca07640bd6cb66f8c4c"
   },
-  "evidence_manifest_sha256": "29a87bd6d6405c09b55c42fbc57be8605dec3bd77b693c5a7264e451c950e94d",
+  "evidence_manifest_sha256": "c04d63faebdd5ba5e23fc977668707209a3020e4a326c51bb3c28efb49a48687",
   "study": 26,
   "title": "Visual search and scene construction"
 }
