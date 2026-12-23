@@ -1,0 +1,12 @@
+test_all_trials_and_fixation_comparison (test_core.VisionCoreTests.test_all_trials_and_fixation_comparison) ... ok
+test_greedy_information_gain_prefers_informative_cell (test_core.VisionCoreTests.test_greedy_information_gain_prefers_informative_cell) ... ok
+test_policy_visibility_and_equal_budget (test_core.VisionCoreTests.test_policy_visibility_and_equal_budget) ... ok
+test_posterior_and_entropy (test_core.VisionCoreTests.test_posterior_and_entropy) ... ok
+test_scenes_pinned_and_split (test_core.VisionCoreTests.test_scenes_pinned_and_split) ... ok
+test_generate_and_verify_evidence (test_study.VisionStudyTests.test_generate_and_verify_evidence) ... ok
+test_protocol_declares_visibility_and_synthetic_fixation_boundary (test_study.VisionStudyTests.test_protocol_declares_visibility_and_synthetic_fixation_boundary) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.490s
+
+OK

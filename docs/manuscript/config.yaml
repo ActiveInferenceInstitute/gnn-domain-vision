@@ -1,0 +1,33 @@
+paper:
+  title: "Visual search and scene construction: which glance reveals the structure of a scene?"
+  cover:
+    image: docs/manuscript/figures/cover.png
+    alt: "Graphical abstract. Which glance reveals the structure of a scene?. Gate passes: 480 trial rows over 40 held-out scenes; equal pixel budgets Recognition accuracy versus glimpses (40 unseen scenes): saliency: 0.325 / 0.300 / 0.300 / 0.850 (K=1..4). Scope: Publish scan paths with per-glimpse posterior changes. Prior active vision work is substantial. The contribution is a controlled comparison of task success and human gaze under identical visibility co"
+  frontmatter:
+  - 00a_plate.md
+  - 00b_plate.md
+  - 00c_plate.md
+  - 00d_plate.md
+authors:
+- name: Daniel Ari Friedman
+  affiliation: Active Inference Institute
+  email: daniel@activeinference.institute
+  orcid: 0000-0001-6232-9096
+publication:
+  release_status: unreleased
+metadata:
+  language: en
+manuscript_dir: docs/manuscript
+rendering:
+  section_breaks: false
+  figure_height_fraction: 0.59
+  front_matter_figure_height_fraction: 0.64
+  cover_height_fraction: 0.51
+  include_date: false
+render:
+  formats:
+    pdf: true
+    html: true
+    slides: false
+    docx: false
+    epub: false
