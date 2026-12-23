@@ -53,7 +53,7 @@ def sha256_file(path: Path) -> str:
 def collect_protocol() -> dict[str, Any]:
     return {
         "schema": "vision-pilot-protocol/v1",
-        "study": "Deferred Study 26: Visual search and scene construction",
+        "study": "GNN Research Study 26: Visual search and scene construction",
         "date": "2026-12-22",
         "release_boundary": "Local exploratory synthetic masked-cell scene pilot only. No remote writes, publication, merge or deposit. No real-image recognition or human-gaze claim; fixation comparison uses a separate synthetic fixation-like file, not human data.",
         "pinned_scenes": {
@@ -86,7 +86,7 @@ def collect_protocol() -> dict[str, Any]:
         "limitations": [
             "Synthetic 4x4 cell-symbol scenes with six classes; no real images, saliency benchmark data or task labels were downloaded.",
             "Synthetic saliency and center-bias maps are hand-constructed proxies, not model-predicted saliency on images.",
-            "Fixation comparison uses a separate synthetic gaze-like distribution, not human fixations; gaze claims remain deferred until fixation tasks and image sets match.",
+            "Fixation comparison uses a separate synthetic gaze-like distribution, not human fixations; gaze claims remain out of scope until fixation tasks and image sets match.",
             "One-step greedy information gain with known channel/noise; no zoom, revisit or movement cost beyond equal glimpse budget.",
         ],
     }
@@ -197,7 +197,7 @@ def write_report(path: Path, analysis: dict[str, Any]) -> None:
     lines = [
         "# Visual search and scene construction pilot",
         "",
-        "Local exploratory synthetic masked-cell scene pilot for Deferred Study 26. No remote write or public release occurred.",
+        "Local exploratory synthetic masked-cell scene pilot for GNN Research Study 26. No remote write or public release occurred.",
         "",
         "## Gate checks",
         "",

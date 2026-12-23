@@ -18,7 +18,7 @@ This paper reports **Visual search and scene construction** in the GNN program's
 - Strict visibility audit: only chosen cells enter observations, `accessed`
   cells equal chosen cells, posterior uses exactly observed cells.
 - Separate synthetic fixation-like distribution (NOT human data) for a gaze
-  comparison via KL and top-3 overlap; real fixation benchmark deferred.
+  comparison via KL and top-3 overlap; real fixation benchmark out of scope.
 - 7 tests, 5 evidence files (protocol, scene data, trial results, analysis,
   report), deterministic replay manifest. It retains all local evidence and reports limitations and release boundaries explicitly.
 

@@ -2,18 +2,27 @@
   "alt": "Graphical abstract. Which glance reveals the structure of a scene?. Gate passes: 480 trial rows over 40 held-out scenes; equal pixel budgets Recognition accuracy versus glimpses (40 unseen scenes): saliency: 0.325 / 0.300 / 0.300 / 0.850 (K=1..4). Scope: Publish scan paths with per-glimpse posterior changes. Prior active vision work is substantial. The contribution is a controlled comparison of task success and human gaze under identical visibility co",
   "category": "Perception",
   "components": {
+    "scripts/check_evidence.py": "e7692b00f759649deff90bc6da4ecc9ead39d83926fffd0c864e7a8fa60cb2a6",
     "scripts/illustrate.py": "ab8c2eb6fe1b34679ebb71f5356ce0d434910f056100fa8f578f4cd90b7ffd60",
     "scripts/offline.py": "22aa90ea607491b6d07afab285ce9f5f5dd9e580a1dcdcc126ddc1b059ebe614",
     "scripts/register.py": "cd1469ec31d7feb012d5be540ed5a033d05cbb09453d2e0a958f21c25c8f5777",
-    "scripts/check_evidence.py": "e7692b00f759649deff90bc6da4ecc9ead39d83926fffd0c864e7a8fa60cb2a6",
-    "tests/test_publication.py": "a0b3da7a5c3e1c05b00799277b77a16dceaa7e27bb70d517fc7151361a826b17"
+    "tests/test_publication.py": "960326fd891588f249f489acbff408ec585b7184250c788f7b90043621d8b722"
   },
+  "concept_doi": "10.5281/zenodo.25580572",
+  "conceptrecid": "25580572",
+  "doi": "10.5281/zenodo.25580573",
+  "doi_status": "10.5281/zenodo.25580573",
+  "github_release": "https://github.com/ActiveInferenceInstitute/gnn-domain-vision/releases/tag/v2026.12.23",
   "heading": "Which glance reveals the structure of a scene?",
-  "release_status": "unreleased",
+  "publication_date": "2026-12-23",
+  "release_status": "published",
+  "release_tag": "v2026.12.23",
   "studies": [
     "Recognition accuracy versus glimpse budget (40 unseen scenes)",
     "Synthetic fixation comparison (separate synthetic file, NOT human data)"
   ],
   "title": "Visual search and scene construction: which glance reveals the structure of a scene?",
-  "version": "2026.12.23"
+  "version": "2026.12.23",
+  "zenodo_record_id": "25580573",
+  "zenodo_record_url": "https://zenodo.org/records/25580573"
 }
