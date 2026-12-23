@@ -15,7 +15,7 @@
   .300/.925/.950/.975; greedy .900/.750/.975/1.000. Primary K=3: greedy .975 vs
   center .950 vs saliency .300. Synthetic fixation KL: saliency 2.847, center
   2.197, greedy 3.450 bits (top-3 overlaps 0/1/0).
-- **Deferred:** real images, saliency benchmark data, human fixation files
+- **Out of scope:** real images, saliency benchmark data, human fixation files
   matched to tasks, zoom/revisit/movement cost, learned object detectors.
 - **Boundary:** synthetic protocol only; no remote/public/archive action; prior
   receipts preserved; gaze comparison explicitly synthetic.

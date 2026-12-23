@@ -1,1 +1,1 @@
-"""Local exploratory pilot for Deferred Study 26 (visual search and scene construction)."""
+"""Local exploratory pilot for GNN Research Study 26 (visual search and scene construction)."""
