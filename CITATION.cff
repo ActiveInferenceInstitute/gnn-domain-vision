@@ -55,6 +55,9 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.25580572
     description: "Concept DOI for the preprint series"
+  - type: url
+    value: https://www.alphaxiv.org/abs/2612.visual-search-scene-structure
+    description: alphaXiv AI Track discussion page
 preferred-citation:
   type: unpublished
   title: "Visual search and scene construction: which glance reveals the structure of a scene?"
