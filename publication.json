@@ -1,4 +1,9 @@
 {
+  "alphaxiv": {
+    "slug": "2612.visual-search-scene-structure",
+    "track": "ai",
+    "url": "https://www.alphaxiv.org/abs/2612.visual-search-scene-structure"
+  },
   "alt": "Graphical abstract. Which glance reveals the structure of a scene?. Gate passes: 480 trial rows over 40 held-out scenes; equal pixel budgets Recognition accuracy versus glimpses (40 unseen scenes): saliency: 0.325 / 0.300 / 0.300 / 0.850 (K=1..4). Scope: Publish scan paths with per-glimpse posterior changes. Prior active vision work is substantial. The contribution is a controlled comparison of task success and human gaze under identical visibility co",
   "category": "Perception",
   "components": {
